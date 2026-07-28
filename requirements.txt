@@ -1,5 +1,5 @@
-streamlit==1.38.0
-google-genai
+streamlit
+google-generativeai
 plotly
 reportlab
 python-dotenv
