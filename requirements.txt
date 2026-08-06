@@ -1,5 +1,0 @@
-streamlit
-google-generativeai
-plotly
-reportlab
-python-dotenv
